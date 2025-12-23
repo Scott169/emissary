@@ -55,10 +55,17 @@ impl From<AddressBookTab> for Tab {
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum SidebarMessage {
     Dashboard,
+    RouterList,
     AddressBook,
     Bandwidth,
     HiddenServices,
     Settings,
+}
+
+pub enum RouterListTab {
+    AllRouters,
+    AllRoutersWithFullInfo,
+    
 }
 
 #[derive(Debug, Clone)]

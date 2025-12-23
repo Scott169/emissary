@@ -74,6 +74,7 @@ mod dashboard;
 mod graph;
 mod hidden_services;
 mod network_status;
+mod router_list;
 mod settings;
 mod sidebar;
 mod svg_util;
@@ -1125,6 +1126,7 @@ impl RouterUi {
 
         let content = match self.view {
             SidebarMessage::Dashboard => self.dashboard(),
+            SidebarMessage::RouterList => self.router_list(),
             SidebarMessage::Bandwidth => self.bandwidth(),
             SidebarMessage::HiddenServices => self.hidden_services(),
             SidebarMessage::Settings => self.settings(),

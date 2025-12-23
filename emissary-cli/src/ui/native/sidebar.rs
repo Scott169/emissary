@@ -37,6 +37,11 @@ pub fn sidebar<'a>(selected: Option<SidebarMessage>, active: bool) -> Container<
             "Dashboard",
         ),
         (
+            SidebarMessage::RouterList,
+            server::HANDLE.clone(),
+            "Routers",
+        ),
+        (
             SidebarMessage::Bandwidth,
             bandwidth::HANDLE.clone(),
             "Bandwidth",
@@ -56,6 +61,7 @@ pub fn sidebar<'a>(selected: Option<SidebarMessage>, active: bool) -> Container<
             settings::HANDLE.clone(),
             "Settings",
         ),
+        
     ];
 
     let mut col = column![
